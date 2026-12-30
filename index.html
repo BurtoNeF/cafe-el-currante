@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Café "El currante" carreras para vagos</title>
+<meta name="description" content="Clasificación y cuatro vueltas contra tus amigos, desde el móvil o el ordenador. Gratis y sin instalar nada."><meta property="og:title" content="Café &quot;El currante&quot; carreras para vagos"><meta property="og:description" content="Clasificación y cuatro vueltas contra tus amigos, desde el móvil o el ordenador. Gratis y sin instalar nada."><meta property="og:image" content="portada.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#5b1220"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+@font-face{font-family:Saira;src:url(saira.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}@font-face{font-family:Saira;font-style:italic;src:url(saira-i.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+html{height:100%}body{margin:0;min-height:100%;color:#fff;font:17px/1.4 Saira,system-ui,sans-serif;background:repeating-conic-gradient(from 0deg at 50% 210px,#8a2029 0 7deg,#6d1723 7deg 14deg) fixed;padding:calc(22px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
+h1{margin:0;font-weight:900;font-style:italic;font-stretch:80%;line-height:.8;font-size:clamp(50px,16vw,92px);filter:drop-shadow(0 3px 0 #3a0911) drop-shadow(0 7px 9px #1c0308b0);transform:rotate(-3deg);text-align:center}
+h1 span,h1 b{display:block;font-weight:900;padding:.04em .06em .1em;-webkit-background-clip:text;background-clip:text;color:transparent;background-image:linear-gradient(#ffe98f 18%,#ffbd2b 50%,#f0730f 88%)}h1 span{font-size:.5em;background-image:linear-gradient(#fff,#ffe6c4 60%,#f6b98a);margin-bottom:-.12em}
+.lema{margin:0;transform:rotate(-3deg);background:#e3261f;color:#fff3dc;font-size:20px;font-weight:800;font-style:italic;line-height:1;padding:7px 20px 8px;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+.coches{width:min(560px,112vw);margin:14px 0 -34px;position:relative;filter:drop-shadow(0 14px 12px #1c030899)}
+form,#sube{width:min(420px,100%);background:radial-gradient(120% 70% at 50% 0,#7a1a28,#2a0710 85%);border:2px solid #ffb81f;border-radius:14px;padding:44px 18px 20px}
+#sube{text-align:center}
+h2{margin:0 0 4px;font-size:27px;font-weight:800;font-style:italic;line-height:1.1}
+label{display:block;margin-top:12px;font-weight:600}input{display:block;width:100%;font:inherit;color:#fff;background:#4a1220;border:1px solid #a04b5c;border-radius:8px;min-height:50px;padding:10px 12px;margin-top:4px}
+.cl{position:relative}.cl input{padding-right:78px}.cl button{position:absolute;right:3px;bottom:3px;min-height:44px;background:none;border:0;color:#ffd257;font:inherit;font-weight:700;padding:0 12px}
+:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
+.go{display:block;width:100%;border:0;border-radius:8px;background:linear-gradient(#ffd95e,#ffab1a 55%,#f07a12);color:#3a0911;box-shadow:inset 0 2px 0 #fff8,0 4px 0 #a3430c;font:inherit;font-size:23px;font-weight:800;font-style:italic;min-height:58px;margin-top:18px;cursor:pointer}.go:disabled{filter:saturate(.5) brightness(.85)}
+p{margin:6px 0}.n{font-size:14px;color:#efcfb4}#m{min-height:24px;font-weight:700;color:#ffd257;margin:10px 0 0}
+.bar{height:18px;border-radius:9px;background:#1c0308;border:3px solid #1c0308;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;border-radius:6px;background:linear-gradient(#ffd95e,#f07a12);transform-origin:0 0;transform:scaleX(0)}[hidden]{display:none!important}
+</style></head><body>
+<h1><span>Café</span><b>"El currante"</b></h1><p class="lema">Carreras para vagos</p>
+<img class="coches" src="coches.webp" alt="" width="1400" height="437" style="height:auto">
+<form id="f" hidden><h2>Entra a correr</h2><p class="n">Solo para el grupo. Pide la contraseña a quien te haya invitado.</p>
+<label>Correo electrónico<input id="c" type="email" name="email" autocomplete="username" inputmode="email" autocapitalize="off" required maxlength="80"></label>
+<label>Nombre de piloto<input id="n" type="text" name="nickname" autocomplete="nickname" required maxlength="14"></label>
+<label class="cl">Contraseña del grupo<input id="k" type="password" name="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required maxlength="80"><button type="button" id="v" aria-pressed="false">Ver</button></label>
+<p id="m" role="status"></p><button class="go" id="e">Entrar</button>
+<p class="n">Tu correo distingue tus vueltas de las de los demás. Usa siempre el mismo, también en otro móvil. No se envía a nadie: el grupo solo ve tu nombre.</p></form>
+<div id="sube" hidden><h2 id="t">Calentando motores</h2><div class="bar"><i id="b"></i></div><p class="n" id="x" role="status">Descargando el juego…</p><button class="go" id="r" hidden>Volver a intentarlo</button></div>
+<script>(() => {
+const P = {"s": "Fgl3JycjezqhKfzBLa48Sw==", "n": 600000, "i": "G5O14ZTzOgj4Ta6K", "c": "2SEkQHf9KfLFjbd3YvxuXqaP37iuEffi4UeGPcid4hycTlhAbVkWOUbi2u4sqrzs", "g": "82520ff0ac6d", "z": 4896867, "v": "f191604f2c"}, $ = i => document.getElementById(i), E = new TextEncoder(), S = window.crypto && crypto.subtle;
+const deb = s => Uint8Array.from(atob(s), x => x.charCodeAt(0)), b64 = u => btoa(String.fromCharCode(...u)), hex = u => [...u].map(x => x.toString(16).padStart(2, '0')).join('');
+const llano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const di = x => { $('m').textContent = x; };
+const lee = () => { try { return JSON.parse(localStorage.getItem('cur-cuenta')); } catch (e) { return null; } };
+async function llave(pal) { const m = await S.importKey('raw', E.encode(llano(pal)), 'PBKDF2', false, ['deriveKey']), q = await S.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: deb(P.s), iterations: P.n }, m, { name: 'AES-GCM', length: 256 }, false, ['decrypt']); return new Uint8Array(await S.decrypt({ name: 'AES-GCM', iv: deb(P.i) }, q, deb(P.c))); }
+async function idDe(K, correo) { const h = await S.importKey('raw', K, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); return hex(new Uint8Array(await S.sign('HMAC', h, E.encode('piloto:' + correo)))).slice(0, 32); }
+async function baja() { const d = document.getElementById('datos'); if (d) return deb(d.textContent.trim()); const r = await fetch('juego.dat?v=' + P.v); if (!r.ok) throw new Error('red'); if (!r.body) return new Uint8Array(await r.arrayBuffer()); const l = r.body.getReader(), T = new Uint8Array(P.z); let n = 0; for (;;) { const { done, value } = await l.read(); if (done) break; if (n + value.length > P.z) throw new Error('red'); T.set(value, n); n += value.length; $('b').style.transform = `scaleX(${n / P.z})`; } if (n !== P.z) throw new Error('red'); return T; }
+async function abre(cta) {
+  $('f').hidden = true; $('sube').hidden = false; $('r').hidden = true; $('x').textContent = 'Descargando el juego…';
+  let K; try { K = await S.importKey('raw', deb(cta.k), 'AES-GCM', false, ['decrypt']); } catch (e) { return pide(); }
+  let html; try { const T = await baja(); $('b').style.transform = 'none'; $('x').textContent = 'Preparando la pista…'; const z = await S.decrypt({ name: 'AES-GCM', iv: T.subarray(0, 12) }, K, T.subarray(12)); html = await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text(); }
+  catch (e) { if (e.name === 'OperationError') { try { localStorage.removeItem('cur-cuenta'); } catch (x) {} pide(); return di('Hay que volver a entrar con la contraseña del grupo.'); } $('t').textContent = 'No se ha podido cargar'; $('x').textContent = typeof DecompressionStream === 'undefined' ? 'Tu navegador es antiguo. Actualízalo y vuelve a abrir el juego.' : 'Revisa la conexión y vuelve a intentarlo.'; $('r').hidden = false; $('r').onclick = () => { $('t').textContent = 'Calentando motores'; abre(cta); }; return; }
+  window.CUENTA = { ...cta, g: P.g }; document.open(); document.write(html); document.close();
+}
+function pide() { const a = lee(); $('sube').hidden = true; $('f').hidden = false; if (a) { $('c').value = a.correo || ''; $('n').value = a.nom || ''; } }
+$('v').onclick = () => { const s = $('k').type === 'password'; $('k').type = s ? 'text' : 'password'; $('v').textContent = s ? 'Ocultar' : 'Ver'; $('v').setAttribute('aria-pressed', s); };
+$('f').noValidate = true; $('f').onsubmit = async e => {
+  e.preventDefault(); const correo = $('c').value.trim().toLowerCase(), nom = $('n').value.trim().slice(0, 14);
+  if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(correo)) { di('Escribe un correo válido, por ejemplo nombre@correo.com.'); return $('c').focus(); }
+  if (!nom) { di('Escribe tu nombre de piloto.'); return $('n').focus(); } if (!llano($('k').value)) { di('Escribe la contraseña del grupo.'); return $('k').focus(); }
+  $('e').disabled = true; di('Comprobando…'); try { const K = await llave($('k').value), cta = { correo, nom, k: b64(K), id: await idDe(K, correo) }; try { localStorage.setItem('cur-cuenta', JSON.stringify(cta)); } catch (x) {} di(''); $('k').value = ''; await abre({ ...cta, nueva: true }); } catch (x) { di('La contraseña del grupo no es correcta.'); $('k').focus(); } if ($('e')) $('e').disabled = false;
+};
+if (!S) { pide(); $('e').disabled = true; di('Abre el juego desde su dirección web (https). Así no se puede comprobar la contraseña.'); }
+else { const a = lee(); a && a.k && a.id && a.correo ? abre(a) : pide(); }
+})()</script>
+</body></html>
